@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "smartstoragepro:block/terminal_top",
+    "bottom": "smartstoragepro:block/terminal_bottom",
+    "side": "smartstoragepro:block/terminal_side"
+  }
+}

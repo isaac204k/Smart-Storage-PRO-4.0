@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "R": "minecraft:redstone",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "  R",
+    " I ",
+    "S  "
+  ],
+  "result": {
+    "id": "smartstoragepro:storage_linker"
+  }
+}
